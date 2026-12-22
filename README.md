@@ -28,6 +28,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 Open frameworks, customs portal APIs, and automated filing software for submitting import/export declarations to global customs authorities.
 
+- [china-uscc-validator](https://github.com/sxdhit/china-uscc-validator) — Zero-dependency MIT-licensed JS/TS and Python validator for China 18-character Unified Social Credit Codes (GB 32100-2015) and China Customs Advance Manifest (`USCI+`) strings, with browser demo.
 - [WCO Data Model](https://github.com/wco) — International data specifications developed by the World Customs Organization for cross-border customs declarations and single window operations.
 - [Open-Customs-Declaration](https://github.com/trade-compliance) — Microservices and schemas for generating standardized XML/JSON import entries across global customs networks.
 - [ASYCUDA Integration Tools](https://github.com/unctad) — Open components and data structures for interfacing with UNCTAD’s automated system for customs data.
