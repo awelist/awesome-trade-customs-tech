@@ -53,6 +53,8 @@ Sanctions list aggregators, export control classification (ECCN) checkers, and d
 
 Engines and API integrations for calculating total landed cost, including tariffs, customs fees, VAT, and shipping.
 
+- [CNSourceKit](https://cnsourcekit.com) — Free, no-login browser toolkit for China sourcing and 1688 import modeling, covering 12-country DDP landed cost estimation, CNY/USD FX spread checks, and bulk spreadsheet link conversion.
+
 ### Open Source Calculators
 
 - [Landed-Cost-Engine](https://github.com/crossborder-dev) — Open-source calculation engine computing duty rates, de minimis thresholds, and import taxes per destination country.
