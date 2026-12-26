@@ -47,6 +47,7 @@ Sanctions list aggregators, export control classification (ECCN) checkers, and d
 
 - [Open-Sanctions](https://github.com/opensanctions/opensanctions) — Open-source international sanctions, politically exposed persons (PEPs), and restricted entity database aggregator.
 - [Denied-Party-Screening-Engine](https://github.com/trade-compliance) — Fast fuzzy matching library designed to screen transaction parties against global watchlists.
+- [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app/) — Free calculator estimating EU Extended Producer Responsibility (EPR) registration and reporting costs by country and product category for cross-border sellers.
 - [Export-Control-Classification-Kit](https://github.com/bis-gov) — Algorithmic logic for identifying Dual-Use goods and Commerce Control List (CCL) numbers.
 
 ## Landed Cost & Duty Calculators
