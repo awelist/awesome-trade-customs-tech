@@ -53,6 +53,8 @@ Sanctions list aggregators, export control classification (ECCN) checkers, and d
 
 Engines and API integrations for calculating total landed cost, including tariffs, customs fees, VAT, and shipping.
 
+- [CBAM Factory File](https://cbamfactoryfile.com/calculator) — Free EU CBAM liability calculator comparing default values and actual emissions, with emissions and customs data-preparation software for non-EU exporters. Not an accredited verifier.
+
 ### Open Source Calculators
 
 - [Landed-Cost-Engine](https://github.com/crossborder-dev) — Open-source calculation engine computing duty rates, de minimis thresholds, and import taxes per destination country.
